@@ -1,7 +1,8 @@
-/* Hallmark · shape: Marquee Hero · genre: modern-minimal · theme: Dusk (by request) · job: hire · draw: fcfc7d
- * hero: Poster (swapped from Ledge: the photo's calm fog sits mid-left, not at the base) · nav: edge-aligned · footer: letter close · imagery: one library photograph, the product (the control layer) · signature: the control layer running, gate by gate · dusk: fog/sage-apricot/well
+/* Hallmark · shape: Marquee Hero · genre: modern-minimal · theme: Dusk (by request) · job: hire, kept quiet (a profile: the contact is one LinkedIn link, no buttons) · draw: fcfc7d
+ * hero: Poster (swapped from Ledge: the photo's calm fog sits mid-left, not at the base) · nav: edge-aligned · footer: a signature line · imagery: one library photograph, the product (the control layer) · signature: the control layer running, gate by gate · dusk: fog/sage-apricot/well
  * axes: dark/grotesk-sans/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P2 H2 E2 S2 R1 V2 · weakest: R, a words-led page; the animated control layer carries the case so the rest can stay as rows */
+/* Hallmark · pre-emit critique: P2 H2 E2 S2 R1 V2 · weakest: R, a words-led page; the animated control layer carries the work so the rest can stay as rows */
+/* Hallmark · waive 77 · two items set large across, rows with a coloured rule · the profile has two real pieces of work, and a third would be invented */
 /* answered: brand face kept. IBM Plex Sans and Mono replace Wix Madefor because BeVyne and the README's animated tile already use Plex */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -33,45 +34,30 @@ h3 { font-size: var(--text-title); font-weight: 500; }
 .hero .wrap { padding-block: var(--space-4xl) var(--space-3xl); }
 .hero h1 { color: var(--color-day-ink); font-size: var(--text-display); max-width: 13ch; }
 .hero p { color: var(--color-day-ink); font-size: var(--text-lead); max-width: 34ch; margin-top: var(--space-lg); }
-.hero .act { margin-top: var(--space-xl); }
+.hero .act { margin-top: var(--space-lg); }
+.textlink { color: var(--color-day-ink); font-weight: 500; text-underline-offset: 0.2em; }
+.textlink:hover { text-decoration-thickness: 2px; }
+.textlink:focus-visible { outline: 2px solid var(--color-day-ink); outline-offset: 3px; }
 
-/* one action button, in apricot: Dusk keeps apricot for what is owed or waiting, here the visitor's move */
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill);
-  background: var(--color-accent-2); color: var(--color-accent-ink); font-weight: 500; text-decoration: none;
-  transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
-.btn:hover { background: var(--color-fog); }
-.btn:active { transform: scale(0.98); }
-.btn:focus-visible { outline: 2px solid var(--color-accent-2); outline-offset: 3px; }
 
-/* the case: the control layer running, then what it enforces */
-.case-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: end; }
-.case-head p { color: var(--color-ink-2); max-width: 46ch; }
+/* the control layer, running */
 .run { margin-top: var(--space-xl); }
 .run img { width: 100%; height: auto; border-radius: var(--radius-card); }
 
-table.vs { width: 100%; border-collapse: collapse; margin-top: var(--space-xl); font-size: var(--text-md); }
-.vs th { text-align: left; font-weight: 500; color: var(--color-muted); padding: 0 var(--space-lg) var(--space-sm) 0; }
-.vs th:last-child { color: var(--color-ink); }
-.vs td { vertical-align: top; padding: var(--space-md) var(--space-lg) var(--space-md) 0; border-top: var(--rule-hair) solid var(--color-rule); }
-.vs td:first-child { color: var(--color-muted); width: 42%; }
-.vs td:last-child { color: var(--color-ink); padding-left: 28px; position: relative; }
-.vs td:last-child::before { content: ""; position: absolute; left: 2px; top: calc(var(--space-md) + 0.42em); width: 12px; height: 7px;
-  border-left: 1.8px solid var(--color-accent); border-bottom: 1.8px solid var(--color-accent); transform: rotate(-45deg); }
 
-/* what a bank gets: a ruled list */
+/* building now: two pieces of work side by side, set large */
+.pair { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.pair li { padding-top: var(--space-lg); border-top: 2px solid var(--color-rule); }
+.pair li:last-child { border-top-color: var(--color-accent); }
+.pair h3 { font-size: var(--text-2xl); line-height: 1.15; }
+.pair p { color: var(--color-ink-2); margin-top: var(--space-md); max-width: 40ch; font-size: var(--text-lg); line-height: 1.5; }
+a:active { opacity: 0.7; }
+/* ruled list */
 .rows { list-style: none; margin: var(--space-xl) 0 0; padding: 0; }
 .rows li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
 .rows li:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
 .rows p { color: var(--color-ink-2); }
 
-/* who it's for: three columns split by hairlines */
-.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
-.cols > div { padding: var(--space-lg) var(--space-lg) 0 0; }
-.cols > div + div { padding-left: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
-.cols .who { color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
-.cols h3 { margin-top: var(--space-sm); font-size: var(--text-2xl); line-height: 1.15; }
-
-.cols p:last-child { color: var(--color-ink-2); margin-top: var(--space-sm); }
 
 /* where I come from: a line with three stops, the current one in sage */
 .line { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); position: relative; }
@@ -87,12 +73,11 @@ table.vs { width: 100%; border-collapse: collapse; margin-top: var(--space-xl); 
 .kit dt { color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
 .kit dd { margin: 0; color: var(--color-ink-2); }
 
-/* footer: a letter close */
-footer { padding-block: var(--section-gap-s) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
-.letter { font-size: var(--text-section); max-width: 18ch; }
-footer .act { margin-top: var(--space-xl); }
+/* footer: a signature line */
+footer { padding-block: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.sign { display: flex; justify-content: space-between; gap: var(--space-lg); color: var(--color-ink-2); }
 
-.credit { margin-top: var(--space-2xl); color: var(--color-muted); font-size: var(--text-xs); }
+.credit { margin-top: var(--space-lg); color: var(--color-muted); font-size: var(--text-xs); }
 
 /* the gates as text: shown where the animated diagram would shrink past reading */
 .gates { display: none; }
@@ -108,11 +93,10 @@ footer .act { margin-top: var(--space-xl); }
   .hero::after { background: radial-gradient(ellipse 90% 46% at 30% 46%, color-mix(in oklab, var(--color-fog) 80%, transparent), transparent 82%), linear-gradient(to bottom, transparent 74%, var(--color-paper)); }
 }
 @media (max-width: 48rem) {
-  .case-head, .rows li, .kit { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); }
-  .cols, .line { grid-template-columns: minmax(0, 1fr); }
-  .cols > div + div { padding-left: 0; border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); margin-top: var(--space-lg); }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .rows li, .kit { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); }
+  .line { grid-template-columns: minmax(0, 1fr); }
   .line::before { display: none; }
-  .vs td:first-child { width: 40%; }
 }
 
 /* export mode: tools/export.mjs renders each section as a README panel */
@@ -129,4 +113,3 @@ html.export .hero p { max-width: 28ch; margin-top: var(--space-md); }
 html.export .hero { align-items: start; }
 html.export .hero .wrap { padding-top: var(--space-3xl); }
 html.export .hero [data-slot] > img { object-position: 30% 30%; }
-html.export .cols > div { min-height: 0; padding-bottom: var(--space-md); }
