@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mazin Sbeih</title>
-<meta name="description" content="Ten years in banking and bank tech, now building payment infrastructure and an AI control layer.">
+<meta name="description" content="Ten years in banking and bank tech, now building fintech and AI tools.">
 <link rel="stylesheet" href="./profile.css">
 </head>
 <body>
@@ -17,22 +17,22 @@
 
 <main>
   <section class="hero" data-export="banner" aria-labelledby="hero-h">
-    <div data-slot="hero" data-alt="Fog filling a valley below dark wooded hills at sunset">
-      <img src="./img/fog-valley.jpg" alt="Fog filling a valley below dark wooded hills at sunset" width="1920" height="1254">
-    </div>
     <div class="wrap">
       <h1 id="hero-h">Mazin Sbeih</h1>
-      <p>Ten years in banking and bank tech, now building payment infrastructure.</p>
+      <p>Ten years in banking and bank tech, now building fintech and AI tools.</p>
       <div class="act"><a class="textlink" href="https://www.linkedin.com/in/mazin-sbeih">LinkedIn profile</a></div>
     </div>
   </section>
 
   <section data-export="building" aria-labelledby="now-h">
     <div class="wrap">
-      <h2 id="now-h">Building now</h2>
-      <ul class="pair">
+      <h2 id="now-h">What I’ve built</h2>
+      <ul class="rows">
         <li><h3>Stablecoin settlement</h3><p>Non-custodial settlement infrastructure with fail-closed sanctions screening and a double-entry ledger.</p></li>
         <li><h3>An AI control layer</h3><p>The system I ship code with. Agents propose, hooks enforce the rules, the failing test comes first, and only a human merges.</p></li>
+        <li><h3>Bank Sim</h3><p></p></li>
+        <li><h3>Sales BDR AI</h3><p></p></li>
+        <li><h3>Intent Signal Based CRM</h3><p></p></li>
       </ul>
     </div>
   </section>
@@ -51,7 +51,7 @@
       <ol class="line">
         <li><p class="when">2016 to 2021</p><h3>Inside banks</h3><p>From the teller line to advising business clients on cash management and payments.</p></li>
         <li><p class="when">2021 to 2026</p><h3>Selling to banks</h3><p>Digital banking, lending and identity platforms, through bank risk, compliance and procurement review.</p></li>
-        <li class="now"><p class="when">Now</p><h3>Building</h3><p>Stablecoin settlement and the control layer.</p></li>
+        <li class="now"><p class="when">Now</p><h3>Building</h3><p>The projects above.</p></li>
       </ol>
       <dl class="kit"><dt>AI toolkit</dt><dd>Claude Code, OpenAI Codex, GitHub Copilot, CodeRabbit, ChatGPT, Obsidian</dd></dl>
     </div>
@@ -61,10 +61,7 @@
 <footer>
   <div class="wrap">
     <p class="sign"><span>Mazin Sbeih</span> <a href="https://www.linkedin.com/in/mazin-sbeih">LinkedIn</a></p>
-    <p class="credit">Photograph: <a href="https://commons.wikimedia.org/wiki/File:Vallee-brouillard.jpg">Thomas Bresson</a> (CC BY 3.0, Wikimedia Commons)</p>
   </div>
 </footer>
-<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>
