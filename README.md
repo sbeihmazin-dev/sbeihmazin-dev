@@ -1,6 +1,6 @@
 <img src="assets/banner.png" width="100%" alt="Mazin Sbeih. Ten years in banking and bank tech, now building fintech and AI tools.">
 
-<img src="assets/building.png" width="100%" alt="What I've built. Stablecoin settlement: non-custodial settlement infrastructure with fail-closed sanctions screening and a double-entry ledger. An AI control layer: the system I ship code with. Agents propose, hooks enforce the rules, the failing test comes first, and only a human merges. Bank Sim. Sales BDR AI. Intent Signal Based CRM.">
+<img src="assets/building.png" width="100%" alt="What I've built. Stablecoin settlement: non-custodial settlement with fail-closed sanctions screening and a double-entry ledger. An AI control layer: how I ship code: agents propose, hooks enforce the rules, and only a human merges. Bank Sim: a simulator for running a U.S. community bank end to end, on real public data. Sales BDR AI: an AI business development rep that researches accounts and drafts first outreach. Intent Signal Based CRM: a CRM that ranks accounts by buying-intent signals, not manual stages.">
 
 <img src="assets/control-layer.svg" width="100%" alt="Animated run of the control layer: an agent proposes a change, a human approves the scope, a hook blocks an edit made before the failing test, the failing test is written first, the build goes green, CodeRabbit reviews, and the merge waits for a human.">
 
@@ -15,11 +15,11 @@
 Ten years in banking and bank tech, now building fintech and AI tools.
 
 ### What I've built
-- **Stablecoin settlement.** Non-custodial settlement infrastructure with fail-closed sanctions screening and a double-entry ledger.
-- **An AI control layer.** The system I ship code with. Agents propose, hooks enforce the rules, the failing test comes first, and only a human merges.
-- **Bank Sim.**
-- **Sales BDR AI.**
-- **Intent Signal Based CRM.**
+- **Stablecoin settlement.** Non-custodial settlement with fail-closed sanctions screening and a double-entry ledger.
+- **An AI control layer.** How I ship code: agents propose, hooks enforce the rules, and only a human merges.
+- **Bank Sim.** A simulator for running a U.S. community bank end to end, on real public data.
+- **Sales BDR AI.** An AI business development rep that researches accounts and drafts first outreach.
+- **Intent Signal Based CRM.** A CRM that ranks accounts by buying-intent signals, not manual stages.
 
 How a change moves through the control layer:
 1. The agent proposes a scoped change
