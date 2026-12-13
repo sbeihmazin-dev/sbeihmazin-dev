@@ -1,6 +1,6 @@
 <img src="assets/banner.png" width="100%" alt="Mazin Sbeih. Ten years in banking and bank tech, now building fintech and AI tools.">
 
-<img src="assets/building.png" width="100%" alt="What I've built. Stablecoin settlement: non-custodial settlement with fail-closed sanctions screening and a double-entry ledger. An AI control layer: how I ship code: agents propose, hooks enforce the rules, and only a human merges. Bank Sim: a simulator for running a U.S. community bank end to end, on real public data. Sales BDR AI: an AI business development rep that researches accounts and drafts first outreach. Intent Signal Based CRM: a CRM that ranks accounts by buying-intent signals, not manual stages.">
+<img src="assets/building.png" width="100%" alt="What I've built. Stablecoin settlement: USDC mint and redeem, settlement on Stellar, fail-closed OFAC screening, and a double-entry ledger with reconciliation. An AI control layer: how I ship code: agents propose, hooks enforce the rules, and only a human merges. Bank Sim: a simulator for running a U.S. community bank end to end, on real public data. Sales BDR AI: an AI business development rep that researches accounts and drafts first outreach. Intent Signal Based CRM: a CRM that ranks accounts by buying-intent signals, not manual stages.">
 
 <img src="assets/control-layer.svg" width="100%" alt="Animated run of the control layer: an agent proposes a change, a human approves the scope, a hook blocks an edit made before the failing test, the failing test is written first, the build goes green, CodeRabbit reviews, and the merge waits for a human.">
 
@@ -15,7 +15,7 @@
 Ten years in banking and bank tech, now building fintech and AI tools.
 
 ### What I've built
-- **Stablecoin settlement.** Non-custodial settlement with fail-closed sanctions screening and a double-entry ledger.
+- **Stablecoin settlement.** USDC mint and redeem, settlement on Stellar, fail-closed OFAC screening, and a double-entry ledger with reconciliation.
 - **An AI control layer.** How I ship code: agents propose, hooks enforce the rules, and only a human merges.
 - **Bank Sim.** A simulator for running a U.S. community bank end to end, on real public data.
 - **Sales BDR AI.** An AI business development rep that researches accounts and drafts first outreach.
